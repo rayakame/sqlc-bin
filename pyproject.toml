@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "sqlc-bin"
 # Tracks the sqlc release version. Use a ".postN" suffix for packaging-only fixes.
-version = "1.31.1.post1"
+version = "1.32.0"
 description = "Unofficial pip packaging of sqlc, ships the unmodified upstream release binaries, no Go toolchain required. Not affiliated with the sqlc project."
 readme = "README.md"
 license = "MIT"
